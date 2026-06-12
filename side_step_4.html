@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Jarred" />
+  <title>Side Step 1</title>
+  <style>
+    html {
+      line-height: 1.5;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 1em;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, 'Lucida Console', Consolas, monospace;
+      font-size: 85%;
+      margin: 0;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <script
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+  type="text/javascript"></script>
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Side Step 1</h1>
+<p class="author">Jarred</p>
+</header>
+<h1 class="unnumbered" id="conjecture">Conjecture</h1>
+<p>If <span class="math inline">\(x\)</span>, <span
+class="math inline">\(y\)</span>, <span class="math inline">\(z\)</span>
+are coprime, the <span
+class="math inline">\(gcd(x^2+y^2,x^2-y^2)=2\)</span>, and <span
+class="math inline">\((x^2+y^2)(x^2-y^2)=z^2\)</span>, then <span
+class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are odd while <span
+class="math inline">\(z\)</span> is even.</p>
+<p>Proof:</p>
+<p>By hypothesis, <span class="math inline">\(2\mid (x^2+y^2)\)</span>
+and <span class="math inline">\(2\mid(x^2-y^2)\)</span>. This implies
+<span class="math inline">\(x^2+y^2\)</span> is even and <span
+class="math inline">\(x^2-y^2\)</span> is even.</p>
+<p>Let’s start by showing <span class="math inline">\(x\)</span> and
+<span class="math inline">\(y\)</span> must be odd. We proceed with 3
+cases: <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are odd, <span
+class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are even, and WLOG <span
+class="math inline">\(x\)</span> is even and <span
+class="math inline">\(y\)</span> is odd.</p>
+<p><strong>Case 1: <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are odd</strong></p>
+<p>By hypothesis, <span class="math inline">\(2\mid (x^2+y^2)\)</span>
+and <span class="math inline">\(2\mid (x^2-y^2)\)</span>. This implies
+<span class="math inline">\(x^2+y^2\)</span> is even and <span
+class="math inline">\(x^2-y^2\)</span> is even.</p>
+<p>Let <span class="math inline">\(x=2k+1\)</span> and <span
+class="math inline">\(y=2j+1\)</span> for <span
+class="math inline">\(k,j\in\mathbb{Z}\)</span>. We need to check both
+<span class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> are even and their greatest
+common factor is 2 when <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are odd. Proceeding by substitution we
+see:</p>
+<p><span class="math display">\[\begin{aligned}
+x^2 &amp;+ y^2           &amp;  x^2 &amp;- y^2\\
+(2k+1)^2 &amp;+ (2j+1)^2         &amp;  (2k+1)^2&amp;-(2j+1)^2\\
+4k^2+4k&amp;+1+4j^2+4j+1   &amp;  4k^2+4k+1&amp;-(4j^2+4j+1)\\
+4k^2+4j^2&amp;+4k+4j+2      &amp; 4k^2+4k+1&amp;-4j^2-4j-1\\
+4k^2+4j^2&amp;+4k+4j+2    &amp; 4k^2-4j^2&amp;+4k-4j\\
+2(2k^2+2j^2&amp;+2k+2j+1) &amp; 2(2k^2-2j^2&amp;+2k-2j)
+\end{aligned}\]</span></p>
+<p>Since both can be represented as 2 times an integer value, both are
+even numbers. Further, the greatest common factor is 2, maintaining with
+our hypothesis.</p>
+<p><strong>Case 2: <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are both even</strong></p>
+<p>Let <span class="math inline">\(x=2k\)</span> and <span
+class="math inline">\(y=2j\)</span> for <span
+class="math inline">\(k,j\in\mathbb{Z}\)</span>. We need to check both
+<span class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> are even and their greatest
+common factor is 2 when <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are even. Proceeding by substitution we
+see:</p>
+<p><span class="math display">\[\begin{aligned}
+x^2 &amp;+ y^2           &amp;  x^2 &amp;- y^2\\
+(2k)^2 &amp;+ (2j)^2         &amp;  (2k)^2&amp;-(2j)^2\\
+4k^2&amp;+4j^2   &amp;  4k^2&amp;-(4j^2)\\
+4k^2&amp;+4j^2     &amp; 4k^2&amp;-4j^2\\
+4(k^2&amp;+j^2)    &amp; 4(k^2&amp;-j^2)
+\end{aligned}\]</span></p>
+<p>While both <span class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> can be written in the form of an
+even integer, their greatest common factor is 4, which contradicts with
+our original hypothesis. So <span class="math inline">\(x\)</span> and
+<span class="math inline">\(y\)</span> can not both be even.</p>
+<p><strong>Case 3: WLOG <span class="math inline">\(x\)</span> is odd
+and <span class="math inline">\(y\)</span> is even</strong></p>
+<p>Let <span class="math inline">\(x=2k\)</span> and <span
+class="math inline">\(y=2j\)</span> for <span
+class="math inline">\(k,j\in\mathbb{Z}\)</span>. We need to check both
+<span class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> are even and their greatest
+common factor is 2 when <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> are even. Proceeding by substituting
+into just <span class="math inline">\(x^2+y^2\)</span>. We see:</p>
+<p><span class="math display">\[\begin{aligned}
+    x^2 &amp;+ y^2\\
+    (2k+1)^2 &amp;+ (2j)^2\\
+    4k^2+4k &amp;+ 1+4j^2\\
+    4k^2+4j^2&amp;+4k+1\\
+    2(2k^2+2j^2&amp;+2k)+1
+\end{aligned}\]</span></p>
+<p>For this case, we assumed <span class="math inline">\(x\)</span> was
+odd and <span class="math inline">\(y\)</span> was even WLOG. However,
+in doing so we found that <span class="math inline">\(x^2+y^2\)</span>
+is odd, which contradicts our hypothesis. Hence, we can not have <span
+class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> of different parity as both <span
+class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> must be even. While we could
+expand this case to <span class="math inline">\(x^2-y^2\)</span>, but
+due to our preconditions this is sufficient to conclude the case.</p>
+<p>Having now shown <span class="math inline">\(x\)</span> and <span
+class="math inline">\(y\)</span> must both be off, we seek to prove
+<span class="math inline">\(z\)</span> is even. Recall that <span
+class="math inline">\((x^2+y^2)(x^2-y^2)=z^2\)</span> and both <span
+class="math inline">\(x^2+y^2\)</span> and <span
+class="math inline">\(x^2-y^2\)</span> are even.</p>
+<p>Let <span class="math inline">\(a=x^2+y^2\)</span> and <span
+class="math inline">\(b=x^2-y^2\)</span>. Now, since <span
+class="math inline">\(a\)</span> and <span
+class="math inline">\(b\)</span> are even by our definition, let <span
+class="math inline">\(a=2k\)</span> and <span
+class="math inline">\(b=2j\)</span> for <span
+class="math inline">\(k,j\in\mathbb{Z}\)</span>. Through substitution,
+we see: <span class="math display">\[a\cdot b=z^2\]</span> <span
+class="math display">\[2k\cdot 2j=z^2\]</span> Through factoring we see:
+<span class="math display">\[2(kj)=z^2\]</span> This implies <span
+class="math inline">\(z^2\)</span> is even since it can be written as 2
+times an integer, the general form of an even number. This also suggests
+<span class="math inline">\(2\mid z^2\)</span>.</p>
+<p>Now, in knowing <span class="math inline">\(2\mid z^2\)</span>, we
+need to show <span class="math inline">\(2\mid z\)</span>. <span
+class="math inline">\(z^2\)</span> must be even, and <span
+class="math inline">\(z\)</span> can be either even or odd. Assume for
+the sake of contradiction that <span class="math inline">\(z\)</span> is
+odd. It follows <span class="math inline">\(z=2l+1\)</span> for <span
+class="math inline">\(l\in\mathbb{Z}\)</span>. Through substitution we
+see: <span class="math display">\[z^2\]</span> <span
+class="math display">\[(2l+1)^2\]</span> <span
+class="math display">\[4l^2+4l+1\]</span> <span
+class="math display">\[2(2l^2+2l)+1\]</span> This is the form of an odd
+number, implying <span class="math inline">\(z^2\)</span> is odd. But,
+we said that <span class="math inline">\(z^2\)</span> must be even.
+Thus, we have a contradiction and are left to believe that our original
+assumption was wrong. This means <span class="math inline">\(z\)</span>
+must be even.</p>
+<p>Therefore, we have shown <span class="math inline">\(x\)</span> and
+<span class="math inline">\(y\)</span> must be odd and <span
+class="math inline">\(z\)</span> must be even.
+<strong>Q.E.D.</strong></p>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"rayId":"93b3a94bcc1badca","version":"2025.4.0-1-g37f21b1","r":1,"token":"0357a45f23a943f08700f7f9af191ee6","serverTiming":{"name":{"cfExtPri":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}}}' crossorigin="anonymous"></script>
+</body>
+</html>
